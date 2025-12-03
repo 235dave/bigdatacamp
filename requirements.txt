@@ -1,0 +1,25 @@
+# Core application framework
+streamlit
+
+# LangChain and related packages
+langchain
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+rank_bm25
+# Vector database
+chromadb
+
+# Environment variable management
+python-dotenv
+
+# HTTP requests for API calls
+requests
+streamlit-authenticator
+
+# Used by WebBaseLoader (if you decide to use it later)
+beautifulsoup4
+
+# firebase
+firebase-admin
+google-cloud-firestore
